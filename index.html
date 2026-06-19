@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Todo List</h1>
+
+        <div class="add-todo">
+            <input
+                type="text"
+                id="todo-input"
+                placeholder="Enter a new todo..."
+            />
+            <button id="submit-btn">Submit</button>
+        </div>
+
+        <div class="lists-container">
+
+            <div class="todo-column">
+                <h2>Pending Todos</h2>
+                <ul id="pending-list"></ul>
+            </div>
+
+            <div class="todo-column">
+                <h2>Completed Todos</h2>
+                <ul id="completed-list"></ul>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
